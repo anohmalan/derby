@@ -1,0 +1,3 @@
+﻿  theShawiDerbyExtended.cpp
+C:\Users\anohm\OneDrive - Cégep de Shawinigan\CShawi\progStructure\TP3-theShawiDerbyExtended\TP3-theShawiDerbyExtended\theShawiDerbyExtended.cpp(144,30): warning C4267: 'argument' : conversion de 'size_t' en 'int', perte possible de données
+  TP3-theShawiDerbyExtended.vcxproj -> C:\Users\anohm\OneDrive - Cégep de Shawinigan\CShawi\progStructure\TP3-theShawiDerbyExtended\x64\Debug\TP3-theShawiDerbyExtended.exe
